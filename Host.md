@@ -1,1 +1,1 @@
-This is the Admin page
+This is the Host page
