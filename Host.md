@@ -1,5 +1,5 @@
 # Create Room 
-You can create a room with a displayname and a Modus
+You can create a room with a displayname and a modus
 
 ## async Room
 
