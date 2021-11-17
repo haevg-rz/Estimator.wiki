@@ -1,4 +1,4 @@
-##Join Room
+# Join Room
 You can join a room with a displayname and a roomId You have to fill out both fields
 
 ## Displayname:
