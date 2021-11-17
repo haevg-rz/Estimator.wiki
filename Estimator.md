@@ -12,3 +12,5 @@ You can create a room with a displayname and a Modus
 * TShirt: You can choose between "S, M, L, XL, XXL, coffee, infinite"
 
 ![](https://user-images.githubusercontent.com/62097375/141471673-0ddfa458-5ecb-4337-b9ec-d4727aee8301.png)
+
+You will be redirected after you pressed the button "create"
