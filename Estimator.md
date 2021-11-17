@@ -17,3 +17,6 @@ You will be redirected after you pressed the button "create"
 
 ![](https://user-images.githubusercontent.com/62097375/141474574-9dd41b91-9e5c-4956-9e96-682c5d70026a.png)
 ![](https://user-images.githubusercontent.com/62097375/141479141-cebd3318-c2eb-4902-8d28-f2156d3baee7.png)
+
+* Invide more persons with a link. For the link just press "copy url"
+* With the button "copy roomID" you can also copy the roomId
