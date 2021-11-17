@@ -1,5 +1,2 @@
 
-***
-Welcome to the Estimator wiki!
-
-***
+https://github.com/haevg-rz/Estimator/wiki/Estimator
