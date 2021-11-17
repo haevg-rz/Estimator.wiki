@@ -1,7 +1,7 @@
 # Create Room 
 You can create a room with a displayname and a Modus
 
-## Sync Room
+## sync Room
 
 ### Displayname:
 * The displayname have to be uniqe in the room
