@@ -1,17 +1,28 @@
 # Create Room 
 You can create a room with a displayname and a Modus
 
-## Displayname:
+## Sync Room
+
+### Displayname:
 * The displayname have to be uniqe in the room
 * All other Estimators in the romm will see your name
 
-## Modus:
+### Modus:
 * You can select one of our two modi: Fibonacci and TShirt
 * The modus defines the cards for the estimation
 * Fibonacci: You can choose between "0, 0.5, 1, 2, 3, 5, 8, 13, coffee, infinite"
 * TShirt: You can choose between "S, M, L, XL, XXL, coffee, infinite"
 
 ![](https://user-images.githubusercontent.com/62097375/141471673-0ddfa458-5ecb-4337-b9ec-d4727aee8301.png)
+
+## async Room
+
+![](https://user-images.githubusercontent.com/62097375/141471713-f7ac3464-ceb5-4bef-bf18-704ceb305e6d.png)
+* If you activate async Estimations the romms will be open for a time period
+* You can open the room for 1, 3 or 7 days
+* Copy the link so you can join the room later again. Then you can see the result
+* With the button "leave" you leave the room and can join them later
+* With the button "close" you can close the room. The room will be deleated. No more estimations can be made
 
 # Manage Estimation
 You will be redirected after you pressed the button "create"
