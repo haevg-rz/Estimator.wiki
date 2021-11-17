@@ -21,3 +21,5 @@ You will be redirected after you pressed the button "create"
 
 * Invide more persons with a link. For the link just press "copy url"
 * With the button "copy roomID" you can also copy the roomId
+
+![](https://user-images.githubusercontent.com/62097375/141477600-ef1adcc6-1c8a-420c-a424-6284b15a7408.png)
