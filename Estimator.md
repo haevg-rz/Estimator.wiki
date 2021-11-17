@@ -10,3 +10,4 @@ You can create a room with a displayname and a Modus
 * The modus defines the cards for the estimation
 * Fibonacci: You can choose between "0, 0.5, 1, 2, 3, 5, 8, 13, coffee, infinite"
 * TShirt: You can choose between "S, M, L, XL, XXL, coffee, infinite"
+
