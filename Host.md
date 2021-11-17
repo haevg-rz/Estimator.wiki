@@ -42,6 +42,6 @@ You will be redirected after you pressed the button "create"
 * If you enter an titel all estimators will see this titel if you start the voting
 
 ## Close Estimation:
-*With the button "close voting" you close the estimation
-*The result will be printed on the upper right corner as pie-char
-*If you close the estimation no more estimations can be made
+* With the button "close voting" you close the estimation
+* The result will be printed on the upper right corner as pie-char
+* If you close the estimation no more estimations can be made
