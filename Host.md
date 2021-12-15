@@ -15,7 +15,7 @@ You can create a room with a displayname and a modus
 
 ![](https://user-images.githubusercontent.com/62097375/141471673-0ddfa458-5ecb-4337-b9ec-d4727aee8301.png)
 
-## async Room
+## Async Room
 
 ![](https://user-images.githubusercontent.com/62097375/141471713-f7ac3464-ceb5-4bef-bf18-704ceb305e6d.png)
 * If you activate async Estimations the romms will be open for a time period
